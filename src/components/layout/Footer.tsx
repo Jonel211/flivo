@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import fiamasLogo from '../../assets/fiamas.png';
+import flivoLogo from '../../assets/flivo.png';
 
 interface FooterProps {
   onOpenDownload?: () => void;
@@ -100,16 +100,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
       <div className="max-w-[1440px] mx-auto">
         {/* Fila superior: Marca izquierda + 3 columnas alineadas a la derecha */}
         <div className="flex flex-col md:flex-row items-start justify-between gap-12">
-          {/* Logo blanco FIAMAS */}
+          {/* Logo blanco FLIVO */}
           <button
             type="button"
             onClick={handleLogoClick}
             className="inline-flex items-center group focus:outline-none cursor-pointer"
-            aria-label="Fiamas Inicio"
+            aria-label="Flivo Inicio"
           >
             <img
-              src={fiamasLogo}
-              alt="Fiamas"
+              src={flivoLogo}
+              alt="Flivo"
               className="h-12 sm:h-14 lg:h-16 w-auto object-contain brightness-0 invert group-hover:opacity-85 transition-opacity"
             />
           </button>
@@ -204,7 +204,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
               >
                 Política de Privacidad
               </button>
-              <span className="text-neutral-500">© 2026 Fiamas SaaS</span>
+              <span className="text-neutral-500">© 2026 Flivo SaaS</span>
             </div>
 
             {/* Redes sociales a la derecha con efecto de llenado blanco */}

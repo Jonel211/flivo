@@ -38,7 +38,7 @@ export const ContactSupport: React.FC = () => {
 
             <div className="pt-6">
               <a
-                href="https://wa.me/51967343698?text=Hola%20Fiamas,%20necesito%20soporte%20para%20mi%20tienda"
+                href="https://wa.me/51967343698?text=Hola%20Flivo,%20necesito%20soporte%20para%20mi%20tienda"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="fm-btn w-full"
@@ -97,10 +97,10 @@ export const ContactSupport: React.FC = () => {
                 Envíanos capturas de pantalla, solicitudes de respaldo de cuenta o consultas para varias sucursales.
               </p>
               <a
-                href="mailto:soporte@fiamas.com"
+                href="mailto:soporte@flivo.com"
                 className="mt-5 block p-4 bg-white rounded-2xl font-display font-extrabold text-lg text-brand-primary text-center shadow-xs hover:underline"
               >
-                soporte@fiamas.com
+                soporte@flivo.com
               </a>
             </div>
 

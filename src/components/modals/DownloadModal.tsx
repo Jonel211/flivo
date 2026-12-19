@@ -82,7 +82,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({ isOpen, onClose })
               id="download-modal-title"
               className="font-display font-extrabold text-3xl sm:text-[38px] leading-[1.06] tracking-tight text-white drop-shadow-sm"
             >
-              Instala Fiamas en tu Celular
+              Instala Flivo en tu Celular
             </h3>
             <p className="mt-3 text-sm sm:text-[15px] text-white/85 leading-relaxed max-w-sm">
               Selecciona tu sistema operativo para comenzar a registrar y cobrar los fiados de tu negocio de forma

@@ -107,7 +107,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
         <div className="fm-container bg-surface-pink">
           <ScrollReveal variant="up">
             <h2 className="fm-title text-center max-w-4xl mx-auto mb-12 sm:mb-16">
-              Conoce las aplicaciones Fiamas para Tenderos y Clientes
+              Conoce las aplicaciones Flivo para Tenderos y Clientes
             </h2>
           </ScrollReveal>
 
@@ -258,7 +258,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
                 ¿Aún no digitalizas las cuentas de tu bodega?
               </h2>
               <p className="text-lg sm:text-xl text-white/95 font-medium">
-                Dejar el cuaderno de papel con Fiamas ¡Es un buen plan!
+                Dejar el cuaderno de papel con Flivo ¡Es un buen plan!
               </p>
               <div className="pt-2">
                 <button
@@ -275,7 +275,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
             <div className="lg:col-span-3 flex justify-center">
               <div className="bg-white text-brand-primary rounded-[34px] px-7 py-6 shadow-2xl flex flex-col items-center justify-center text-center max-w-[210px]">
                 <div className="w-12 h-12 rounded-2xl bg-brand-primary flex items-center justify-center mb-2">
-                  <img src={logoWhite} alt="Fiamas" className="w-8 h-8 object-contain" />
+                  <img src={logoWhite} alt="Flivo" className="w-8 h-8 object-contain" />
                 </div>
                 <span className="font-display font-extrabold text-2xl sm:text-3xl leading-[0.95] uppercase tracking-tight">
                   UN
@@ -285,7 +285,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
                   PLAN
                 </span>
                 <span className="text-[11px] font-extrabold tracking-[0.2em] uppercase mt-1.5 text-ink">
-                  FIAMAS
+                  FLIVO
                 </span>
               </div>
             </div>
@@ -294,7 +294,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
             <div className="lg:col-span-4 flex justify-center lg:justify-end">
               <img
                 src={cardTenderosImg}
-                alt="Comerciante feliz con Fiamas"
+                alt="Comerciante feliz con Flivo"
                 className="w-60 sm:w-72 lg:w-80 object-contain drop-shadow-2xl select-none"
               />
             </div>

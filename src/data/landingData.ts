@@ -4,7 +4,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 't1',
     quote:
-      'Antes tenía tres cuadernos con hojas manchadas y perdía fácil S/ 450 al mes en fiados que nadie recordaba. Con Fiamas envío el voucher con el logo de mi bodega por WhatsApp y mis vecinos pagan puntuales.',
+      'Antes tenía tres cuadernos con hojas manchadas y perdía fácil S/ 450 al mes en fiados que nadie recordaba. Con Flivo envío el voucher con el logo de mi bodega por WhatsApp y mis vecinos pagan puntuales.',
     name: 'Doña Rosaura Méndez',
     businessName: 'Bodega Don Chema',
     location: 'San Juan de Lurigancho, Lima',
@@ -26,7 +26,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 't3',
     quote:
-      'Me daba pena cobrarle al vecino de enfrente. Con los recordatorios en tono respetuoso de Fiamas y el comprobante de pago por Yape o efectivo, todos ven el detalle exacto y nunca hay malentendidos.',
+      'Me daba pena cobrarle al vecino de enfrente. Con los recordatorios en tono respetuoso de Flivo y el comprobante de pago por Yape o efectivo, todos ven el detalle exacto y nunca hay malentendidos.',
     name: 'Gladys Morales',
     businessName: 'Abarrotes La Confianza',
     location: 'Arequipa, Perú',
@@ -40,23 +40,23 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq1',
     category: 'clientes',
-    question: '¿Mis clientes necesitan tener instalada la aplicación Fiamas?',
+    question: '¿Mis clientes necesitan tener instalada la aplicación Flivo?',
     answer:
-      'No es obligatorio. Puedes registrar fiados y enviarles su voucher visual o recordatorio directamente por WhatsApp sin que instalen nada. Además, si desean llevar su propio control, pueden descargar la App Fiamas Clientes en su celular, escanear el código QR de tu bodega y ver en tiempo real sus fiados, su límite disponible, su score de pagador (0 a 100) y sus comprobantes de pago.'
+      'No es obligatorio. Puedes registrar fiados y enviarles su voucher visual o recordatorio directamente por WhatsApp sin que instalen nada. Además, si desean llevar su propio control, pueden descargar la App Flivo Clientes en su celular, escanear el código QR de tu bodega y ver en tiempo real sus fiados, su límite disponible, su score de pagador (0 a 100) y sus comprobantes de pago.'
   },
   {
     id: 'faq2',
     category: 'general',
     question: '¿Qué sucede si se va la señal o me quedo sin internet en la bodega?',
     answer:
-      'Fiamas Tendero cuenta con almacenamiento local (modo offline con SQLite) para que sigas registrando fiados y consultando saldos sin conexión. Además, con la función Premium de Sincronización en la nube puedes respaldar y sincronizar automáticamente toda tu información apenas recuperes señal.'
+      'Flivo Tendero cuenta con almacenamiento local (modo offline con SQLite) para que sigas registrando fiados y consultando saldos sin conexión. Además, con la función Premium de Sincronización en la nube puedes respaldar y sincronizar automáticamente toda tu información apenas recuperes señal.'
   },
   {
     id: 'faq3',
     category: 'clientes',
     question: '¿Cómo pagan los clientes su deuda y qué medios de pago soporta?',
     answer:
-      'El cliente realiza el pago directamente en tu tienda usando Efectivo, Yape, Plin u otro medio que aceptes (como transferencia). Tú registras el abono parcial o total en Fiamas Tendero indicando el método de pago, el saldo se actualiza al instante y el cliente puede ver o compartir su comprobante de pago.'
+      'El cliente realiza el pago directamente en tu tienda usando Efectivo, Yape, Plin u otro medio que aceptes (como transferencia). Tú registras el abono parcial o total en Flivo Tendero indicando el método de pago, el saldo se actualiza al instante y el cliente puede ver o compartir su comprobante de pago.'
   },
   {
     id: 'faq4',
@@ -70,7 +70,7 @@ export const FAQS: FaqItem[] = [
     category: 'clientes',
     question: '¿Cómo son los recordatorios de cobro por WhatsApp? ¿Son agresivos?',
     answer:
-      'En absoluto. Fiamas te permite elegir entre 3 tonos según el caso: Respetuoso (cálido y cordial), Firme o Urgente. Incluso puedes enviar un voucher en imagen con el logo de tu tienda y el detalle exacto de los productos fiados para evitar malentendidos.'
+      'En absoluto. Flivo te permite elegir entre 3 tonos según el caso: Respetuoso (cálido y cordial), Firme o Urgente. Incluso puedes enviar un voucher en imagen con el logo de tu tienda y el detalle exacto de los productos fiados para evitar malentendidos.'
   },
   {
     id: 'faq6',
@@ -82,34 +82,34 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq7',
     category: 'seguridad',
-    question: '¿Fiamas emite boletas o facturas electrónicas ante la SUNAT?',
+    question: '¿Flivo emite boletas o facturas electrónicas ante la SUNAT?',
     answer:
-      'No. Fiamas es una herramienta de control interno de fiados, inventario y cobranzas. Los vouchers, comprobantes de pago y reportes PDF generados en la app son de uso informativo y administrativo, y no reemplazan comprobantes de pago oficiales ante la SUNAT.'
+      'No. Flivo es una herramienta de control interno de fiados, inventario y cobranzas. Los vouchers, comprobantes de pago y reportes PDF generados en la app son de uso informativo y administrativo, y no reemplazan comprobantes de pago oficiales ante la SUNAT.'
   },
   {
     id: 'faq8',
     category: 'costos',
     question: '¿Qué incluye la versión gratuita y qué ofrece la función Premium?',
     answer:
-      'Puedes descargar y usar Fiamas gratis para registrar clientes, inventario con escáner, fiados, abonos, límites de crédito, ranking de scoring, recordatorios por WhatsApp y reportes PDF. La sincronización automática de respaldo en la nube forma parte de la función Premium, que puedes activar contactando a nuestro equipo de soporte.'
+      'Puedes descargar y usar Flivo gratis para registrar clientes, inventario con escáner, fiados, abonos, límites de crédito, ranking de scoring, recordatorios por WhatsApp y reportes PDF. La sincronización automática de respaldo en la nube forma parte de la función Premium, que puedes activar contactando a nuestro equipo de soporte.'
   }
 ];
 
 // ---------------------------------------------------------------------------
-// Inicio: bloque introductorio con pasos (¿Qué es Fiamas?)
+// Inicio: bloque introductorio con pasos (¿Qué es Flivo?)
 // ---------------------------------------------------------------------------
 export const INTRO_STEPS: StepSlide[] = [
   {
     number: '01',
-    title: '¿Qué es Fiamas y cómo funciona?',
+    title: '¿Qué es Flivo y cómo funciona?',
     description:
-      'Fiamas es el ecosistema móvil para bodegas y tiendas de barrio que reemplaza el cuaderno de fiados. Escaneas productos por unidad o peso, anotas el crédito en segundos y la app actualiza el saldo de cada cliente automáticamente.'
+      'Flivo es el ecosistema móvil para bodegas y tiendas de barrio que reemplaza el cuaderno de fiados. Escaneas productos por unidad o peso, anotas el crédito en segundos y la app actualiza el saldo de cada cliente automáticamente.'
   },
   {
     number: '02',
     title: '¿Por qué dejar el cuaderno de papel?',
     description:
-      'El papel se moja, se extravía y las sumas manuales generan errores. Con Fiamas cada fiado queda con fecha, hora y detalle de productos, evitando discusiones y pérdidas silenciosas cada mes.'
+      'El papel se moja, se extravía y las sumas manuales generan errores. Con Flivo cada fiado queda con fecha, hora y detalle de productos, evitando discusiones y pérdidas silenciosas cada mes.'
   },
   {
     number: '03',
@@ -121,6 +121,6 @@ export const INTRO_STEPS: StepSlide[] = [
     number: '04',
     title: '¿Cómo participan tus clientes?',
     description:
-      'Reciben sus vouchers y recordatorios directo en WhatsApp sin instalar nada. Además, pueden descargar Fiamas Clientes en su celular, escanear el QR de tu bodega y ver en vivo sus fiados, límite, score y comprobantes.'
+      'Reciben sus vouchers y recordatorios directo en WhatsApp sin instalar nada. Además, pueden descargar Flivo Clientes en su celular, escanear el QR de tu bodega y ver en vivo sus fiados, límite, score y comprobantes.'
   }
 ];

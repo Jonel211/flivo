@@ -38,17 +38,17 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, type, onClose })
             </div>
 
             <p>
-              Bienvenido a <strong>Fiamas</strong>. Al descargar, acceder o utilizar nuestras aplicaciones móviles (Fiamas Tendero y Fiamas Clientes), aceptas cumplir con los siguientes términos y condiciones diseñados para proteger tanto a comerciantes como a sus clientes.
+              Bienvenido a <strong>Flivo</strong>. Al descargar, acceder o utilizar nuestras aplicaciones móviles (Flivo Tendero y Flivo Clientes), aceptas cumplir con los siguientes términos y condiciones diseñados para proteger tanto a comerciantes como a sus clientes.
             </p>
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">1. Objeto del Ecosistema</h4>
             <p>
-              Fiamas es una herramienta de gestión comercial para bodegas y pequeños negocios que permite registrar fiados, productos e inventario, controlar límites de crédito, vincular clientes con código QR, evaluar el score de pagador (0 a 100), exportar reportes en PDF y operar sin internet. Fiamas actúa únicamente como facilitador tecnológico de registro interno, no como entidad bancaria ni prestamista.
+              Flivo es una herramienta de gestión comercial para bodegas y pequeños negocios que permite registrar fiados, productos e inventario, controlar límites de crédito, vincular clientes con código QR, evaluar el score de pagador (0 a 100), exportar reportes en PDF y operar sin internet. Flivo actúa únicamente como facilitador tecnológico de registro interno, no como entidad bancaria ni prestamista.
             </p>
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">2. Comprobantes y Validez Tributaria (SUNAT)</h4>
             <p>
-              Los vouchers, comprobantes de pago y reportes descargados en PDF son de uso estrictamente informativo y administrativo. <strong>Fiamas no emite comprobantes de pago ni facturas electrónicas válidas ante la SUNAT.</strong>
+              Los vouchers, comprobantes de pago y reportes descargados en PDF son de uso estrictamente informativo y administrativo. <strong>Flivo no emite comprobantes de pago ni facturas electrónicas válidas ante la SUNAT.</strong>
             </p>
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">3. Responsabilidad de los Datos y Uso Interno</h4>
@@ -58,7 +58,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, type, onClose })
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">4. Disponibilidad, Modo Offline y Función Premium</h4>
             <p>
-              Fiamas permite trabajar sin internet mediante almacenamiento local en tu dispositivo. La sincronización de respaldo en la nube forma parte de la función Premium. Para consultas o soporte puedes escribirnos a <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
+              Flivo permite trabajar sin internet mediante almacenamiento local en tu dispositivo. La sincronización de respaldo en la nube forma parte de la función Premium. Para consultas o soporte puedes escribirnos a <a href="mailto:soporte@flivo.com" className="text-[#1D9492] underline">soporte@flivo.com</a>.
             </p>
           </div>
         ) : (
@@ -74,7 +74,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, type, onClose })
             </div>
 
             <p>
-              En <strong>Fiamas</strong> entendemos que los fiados representan el corazón y la confianza de tu tienda de barrio. Nos comprometemos solemnemente a proteger la confidencialidad de tus datos y los de tus clientes.
+              En <strong>Flivo</strong> entendemos que los fiados representan el corazón y la confianza de tu tienda de barrio. Nos comprometemos solemnemente a proteger la confidencialidad de tus datos y los de tus clientes.
             </p>
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">1. Información que recopilamos</h4>
@@ -94,7 +94,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, type, onClose })
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">4. Derechos del Titular</h4>
             <p>
-              Puedes solicitar la exportación completa de tus registros a formatos universales (Excel, PDF) o la eliminación definitiva de tu cuenta y base de datos en cualquier momento escribiendo a privacidad@fiamas.com.
+              Puedes solicitar la exportación completa de tus registros a formatos universales (Excel, PDF) o la eliminación definitiva de tu cuenta y base de datos en cualquier momento escribiendo a privacidad@flivo.com.
             </p>
           </div>
         )}

@@ -41,27 +41,27 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
                     <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 font-['Outfit',sans-serif]">
                       Términos y Condiciones de Servicio
                     </h1>
-                    <p className="text-xs text-slate-500 mt-1">Ecosistema Fiamas SaaS • Versión 1.0.0</p>
+                    <p className="text-xs text-slate-500 mt-1">Ecosistema Flivo SaaS • Versión 1.0.0</p>
                   </div>
                 </div>
 
                 <p>
-                  El presente acuerdo regula el uso y acceso al ecosistema <strong>Fiamas</strong>, compuesto por las aplicaciones móviles Fiamas Tendero y Fiamas Clientes (Android e iOS) para bodegas, abarrotes y comercios minoristas.
+                  El presente acuerdo regula el uso y acceso al ecosistema <strong>Flivo</strong>, compuesto por las aplicaciones móviles Flivo Tendero y Flivo Clientes (Android e iOS) para bodegas, abarrotes y comercios minoristas.
                 </p>
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">1. Naturaleza de la Solución</h2>
                 <p>
-                  Fiamas es una herramienta de control interno para crédito informal ("fiados"), gestión de inventario, vinculación por código QR, score de pagador (0 a 100), recordatorios por WhatsApp y reportes en PDF. Fiamas no otorga créditos financieros ni actúa como entidad bancaria.
+                  Flivo es una herramienta de control interno para crédito informal ("fiados"), gestión de inventario, vinculación por código QR, score de pagador (0 a 100), recordatorios por WhatsApp y reportes en PDF. Flivo no otorga créditos financieros ni actúa como entidad bancaria.
                 </p>
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">2. Comprobantes y SUNAT</h2>
                 <p>
-                  Los vouchers visuales, comprobantes de pago y reportes en PDF son únicamente de uso informativo y administrativo. <strong>Fiamas no emite boletas ni facturas electrónicas válidas ante la SUNAT.</strong>
+                  Los vouchers visuales, comprobantes de pago y reportes en PDF son únicamente de uso informativo y administrativo. <strong>Flivo no emite boletas ni facturas electrónicas válidas ante la SUNAT.</strong>
                 </p>
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">3. Privacidad y Uso Aceptable</h2>
                 <p>
-                  Cada comercio es titular exclusivo de sus registros. El usuario se compromete a ingresar información veraz y utilizar los recordatorios por WhatsApp con el consentimiento previo de sus clientes. Dudas o soporte: <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
+                  Cada comercio es titular exclusivo de sus registros. El usuario se compromete a ingresar información veraz y utilizar los recordatorios por WhatsApp con el consentimiento previo de sus clientes. Dudas o soporte: <a href="mailto:soporte@flivo.com" className="text-[#1D9492] underline">soporte@flivo.com</a>.
                 </p>
               </>
             ) : (
@@ -79,7 +79,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
                 </div>
 
                 <p>
-                  En <strong>Fiamas</strong> la privacidad y la confianza de tu negocio son nuestra máxima prioridad. Entendemos el valor del crédito de palabra y protegemos celosamente cada registro de tu tienda.
+                  En <strong>Flivo</strong> la privacidad y la confianza de tu negocio son nuestra máxima prioridad. Entendemos el valor del crédito de palabra y protegemos celosamente cada registro de tu tienda.
                 </p>
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">1. Datos Recopilados</h2>
@@ -94,7 +94,7 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">3. Derechos y Eliminación de Cuenta</h2>
                 <p>
-                  Conservamos tus datos mientras tu cuenta esté activa. Si decides eliminar tu cuenta, toda la información asociada será borrada definitivamente. Puedes ejercer tus derechos de acceso, rectificación o eliminación desde tu perfil en la app o escribiendo a <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
+                  Conservamos tus datos mientras tu cuenta esté activa. Si decides eliminar tu cuenta, toda la información asociada será borrada definitivamente. Puedes ejercer tus derechos de acceso, rectificación o eliminación desde tu perfil en la app o escribiendo a <a href="mailto:soporte@flivo.com" className="text-[#1D9492] underline">soporte@flivo.com</a>.
                 </p>
               </>
             )}

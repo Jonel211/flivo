@@ -126,7 +126,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
             <div className="relative -rotate-6 bg-slate-900 rounded-[26px] p-2 shadow-xl w-[140px] sm:w-[155px] shrink-0">
               <div className="bg-white rounded-[20px] p-3 space-y-2 text-left">
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-extrabold text-brand-primary">FIAMAS</span>
+                  <span className="text-[10px] font-extrabold text-brand-primary">FLIVO</span>
                   <span className="w-2 h-2 rounded-full bg-emerald-500" />
                 </div>
                 <div className="bg-slate-100 rounded-lg p-2">
@@ -159,7 +159,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
             {/* Imagen del tendero */}
             <img
               src={tenderoCardImg}
-              alt="Tendero con Fiamas"
+              alt="Tendero con Flivo"
               className="w-36 sm:w-44 object-contain -ml-3 drop-shadow-md select-none"
             />
           </div>
@@ -167,7 +167,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
           {/* Texto + botón derecha */}
           <div className="lg:w-[52%] text-center lg:text-left space-y-5">
             <p className="font-display text-xl sm:text-[26px] leading-[1.28] text-ink">
-              Conoce las <strong className="text-brand-primary font-bold">herramientas de Fiamas</strong> para tu
+              Conoce las <strong className="text-brand-primary font-bold">herramientas de Flivo</strong> para tu
               mostrador y empieza a cobrar a tiempo.
             </p>
             <div>
@@ -197,14 +197,14 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
               <div className="w-56 h-56 sm:w-72 sm:h-72 rounded-full overflow-hidden border-[6px] border-surface-yellow-soft shadow-2xl">
                 <img
                   src={tenderoPhoto}
-                  alt="Comerciante atendiendo con Fiamas"
+                  alt="Comerciante atendiendo con Flivo"
                   className="w-full h-full object-cover object-center"
                 />
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Tarjeta superior derecha: Comunidad Fiamas */}
+          {/* Tarjeta superior derecha: Comunidad Flivo */}
           <ScrollReveal variant="right" delay={140} className="lg:col-span-4">
             <div className="flex items-center gap-4">
               <div className="hidden sm:flex w-16 h-16 rounded-full bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 shadow-sm">

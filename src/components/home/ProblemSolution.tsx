@@ -8,7 +8,7 @@ import lightIcon from '../../assets/icons/features/light.png';
 
 /**
  * Bloque introductorio del Inicio: texto destacado en tarjeta blanca
- * y carrusel de pasos con las preguntas clave sobre Fiamas.
+ * y carrusel de pasos con las preguntas clave sobre Flivo.
  */
 export const ProblemSolution: React.FC = () => {
   return (
@@ -31,7 +31,7 @@ export const ProblemSolution: React.FC = () => {
         <ScrollReveal variant="up">
           <div className="fm-card px-8 sm:px-14 py-7 sm:py-8 text-center">
             <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-              Con <strong>Fiamas</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
+              Con <strong>Flivo</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
               cliente al instante y cobrar sin incomodidades. Descubre qué es, cómo funciona y por qué es{' '}
               <strong>la mejor forma de dejar el cuaderno</strong> en simples pasos.
             </p>
@@ -44,7 +44,7 @@ export const ProblemSolution: React.FC = () => {
         <StepCarousel
           steps={INTRO_STEPS}
           image={tiendaImg}
-          imageAlt="Bodega atendida con Fiamas"
+          imageAlt="Bodega atendida con Flivo"
           imageClassName="w-[44%] -right-6 xl:-right-10 translate-y-6"
         />
       </ScrollReveal>
