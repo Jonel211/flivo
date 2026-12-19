@@ -19,7 +19,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
       number: '01',
       title: 'Instala la app y registra tu bodega',
       description:
-        'Descarga Fiamas Tendero en Android o iPhone, registra tu DNI (8 dígitos), celular (9 dígitos), nombre y dirección de tu tienda (y RUC opcional) y valida con código SMS.',
+        'Descarga Flivo Tendero en Android o iPhone, registra tu DNI (8 dígitos), celular (9 dígitos), nombre y dirección de tu tienda (y RUC opcional) y valida con código SMS.',
       extra: (
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-center">
           <div className="bg-surface-yellow-soft p-3 rounded-xl border border-brand-primary/20">
@@ -149,7 +149,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
           <ScrollReveal variant="up">
             <div className="fm-card px-8 sm:px-14 py-7 sm:py-8 text-center">
               <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-                Poner en marcha <strong>Fiamas en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
+                Poner en marcha <strong>Flivo en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
                 <strong>5 pasos sencillos</strong> para digitalizar tu libreta de fiados y empezar a cobrar a tiempo.
               </p>
             </div>
@@ -161,7 +161,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
           <StepCarousel
             steps={steps}
             image={tiendaImg}
-            imageAlt="Cómo funciona Fiamas en tu bodega"
+            imageAlt="Cómo funciona Flivo en tu bodega"
             imageClassName="w-[44%] -right-6 xl:-right-10 translate-y-6"
           />
         </ScrollReveal>

@@ -15,7 +15,7 @@ const REASON_TO_TYPE: Record<string, string> = {
 
 const REASON_LABELS: Record<string, string> = {
   asesoria_mostrador: 'Ayuda para empezar a registrar fiados',
-  migrar_cuaderno: 'Pasar las cuentas de mi libreta a Fiamas',
+  migrar_cuaderno: 'Pasar las cuentas de mi libreta a Flivo',
   duda_recibos: 'Pregunta sobre recibos de WhatsApp',
   varias_tiendas: 'Tengo más de una tienda o sucursal',
   otro: 'Otra consulta para mi negocio',
@@ -197,7 +197,7 @@ export const DirectAttentionForm: React.FC = () => {
                 Envíanos un mensaje directo
               </h2>
               <p className="text-base sm:text-lg text-ink leading-relaxed">
-                ¿Necesitas ayuda para pasar las cuentas de tu libreta a Fiamas? Nuestro equipo de mostrador te responde
+                ¿Necesitas ayuda para pasar las cuentas de tu libreta a Flivo? Nuestro equipo de mostrador te responde
                 por WhatsApp o llamada hoy mismo.
               </p>
               <div className="flex justify-center lg:justify-start pt-2">
@@ -318,7 +318,7 @@ export const DirectAttentionForm: React.FC = () => {
                           Selecciona un motivo de consulta...
                         </option>
                         <option value="asesoria_mostrador" className="text-ink">Ayuda para empezar a registrar fiados</option>
-                        <option value="migrar_cuaderno" className="text-ink">Pasar las cuentas de mi libreta a Fiamas</option>
+                        <option value="migrar_cuaderno" className="text-ink">Pasar las cuentas de mi libreta a Flivo</option>
                         <option value="duda_recibos" className="text-ink">Pregunta sobre recibos de WhatsApp</option>
                         <option value="varias_tiendas" className="text-ink">Tengo más de una tienda o sucursal</option>
                         <option value="otro" className="text-ink">Otra consulta para mi negocio</option>

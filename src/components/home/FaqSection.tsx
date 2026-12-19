@@ -27,7 +27,7 @@ export const FaqSection: React.FC = () => {
           <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <h2 className="fm-title">Preguntas frecuentes</h2>
             <p className="text-base sm:text-xl text-ink mt-3">
-              Todo lo que necesitas saber sobre el funcionamiento de Fiamas en tu bodega.
+              Todo lo que necesitas saber sobre el funcionamiento de Flivo en tu bodega.
             </p>
           </div>
         </ScrollReveal>

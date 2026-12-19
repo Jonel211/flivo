@@ -163,7 +163,7 @@ export const InteractivePhoneMockup: React.FC = () => {
             {/* Dynamic Island pill */}
             <div className="absolute left-1/2 -translate-x-1/2 top-2 h-5 w-24 bg-slate-900 rounded-full flex items-center justify-center gap-1.5 px-2">
               <span className="w-1.5 h-1.5 rounded-full bg-[#1D9492]" />
-              <span className="text-[9px] text-white font-medium">Fiamas</span>
+              <span className="text-[9px] text-white font-medium">Flivo</span>
             </div>
 
             <div className="flex items-center gap-1.5">
@@ -627,7 +627,7 @@ export const InteractivePhoneMockup: React.FC = () => {
                   <Store className="w-6 h-6" />
                 </div>
                 <h3 className="text-sm font-bold text-slate-900">Bodega San Antonio</h3>
-                <p className="text-[10px] text-slate-500">Plan Comerciante Fiamas</p>
+                <p className="text-[10px] text-slate-500">Plan Comerciante Flivo</p>
 
                 <div className="bg-white border border-slate-200 rounded-xl p-3 text-left space-y-2 text-xs shadow-xs">
                   <div className="flex justify-between py-1 border-b border-slate-100">

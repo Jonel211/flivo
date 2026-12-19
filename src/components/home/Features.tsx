@@ -30,7 +30,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
         <div>
           <ScrollReveal variant="up">
             <h2 className="fm-title text-center mb-12 sm:mb-16">
-              Más sobre las herramientas Fiamas
+              Más sobre las herramientas Flivo
             </h2>
           </ScrollReveal>
 
@@ -291,7 +291,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                       <img src={reportesIcon} alt="" className="w-12 h-12 object-contain" />
                       <img src={businessChartIcon} alt="" className="w-12 h-12 object-contain" />
                     </div>
-                    <img src={tiendaImg} alt="Panel web Fiamas" className="w-36 object-contain" />
+                    <img src={tiendaImg} alt="Panel web Flivo" className="w-36 object-contain" />
                   </div>
                 </div>
               </div>

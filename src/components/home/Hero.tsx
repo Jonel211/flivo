@@ -10,7 +10,7 @@ import {
   Play
 } from 'lucide-react';
 import { InteractivePhoneMockup } from './InteractivePhoneMockup.tsx';
-import fiamasLogo from '../../assets/fiamas.png';
+import flivoLogo from '../../assets/flivo.png';
 import vendedoraImg from '../../assets/images/hero/vendedora.png';
 import heroTitleImg from '../../assets/images/hero/title.png';
 
@@ -38,7 +38,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
         <div className="absolute inset-y-0 left-[26%] xl:left-[28%] right-0 overflow-hidden">
           <img
             src={vendedoraImg}
-            alt="Comerciante usando Fiamas en su bodega"
+            alt="Comerciante usando Flivo en su bodega"
             className="w-full h-full object-cover object-[24%_15%] xl:object-[20%_15%]"
           />
           {/* Transición suave del blanco hacia la fotografía */}
@@ -56,11 +56,11 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
         <div className="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-6">
           {/* Columna Izquierda: Logo, Titular, Subtítulo, 4 íconos pastel y 2 botones píldora */}
           <div className="w-full lg:w-[46%] xl:w-[44%] space-y-5 text-center lg:text-left">
-            {/* Logo Fiamas */}
+            {/* Logo Flivo */}
             <div className="flex items-center justify-center lg:justify-start">
               <img
-                src={fiamasLogo}
-                alt="Fiamas Logo"
+                src={flivoLogo}
+                alt="Flivo Logo"
                 className="h-11 sm:h-13 lg:h-14 w-auto object-contain"
               />
             </div>
@@ -76,7 +76,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
 
             {/* Descripción breve */}
             <p className="text-sm sm:text-base xl:text-[17px] text-[#334155] max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Fiamas reemplaza los viejos cuadernos de papel por un sistema centralizado, automatizado y transparente.
+              Flivo reemplaza los viejos cuadernos de papel por un sistema centralizado, automatizado y transparente.
             </p>
 
             {/* 4 Pilares con círculos pastel */}
@@ -154,7 +154,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDownload }) => {
           <div className="lg:hidden w-full max-w-lg mx-auto rounded-[28px] overflow-hidden shadow-lg border border-slate-200">
             <img
               src={vendedoraImg}
-              alt="Comerciante usando Fiamas en su bodega"
+              alt="Comerciante usando Flivo en su bodega"
               className="w-full h-56 sm:h-72 object-cover object-[28%_18%]"
             />
           </div>

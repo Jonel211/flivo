@@ -1,8 +1,8 @@
-# Fiamas — Landing Page Oficial de Marketing (SaaS)
+# Flivo — Landing Page Oficial (SaaS)
 
 > **“Digitalizando la confianza de tu negocio.”**
 
-Fiamas es la plataforma SaaS integral diseñada para digitalizar y automatizar el crédito informal (fiados) en tiendas de abarrotes, bodegas, minimarkets y comercios minoristas de Latinoamérica. Reemplaza el cuaderno de papel por un sistema centralizado, automatizado y transparente.
+Flivo es la plataforma SaaS integral diseñada para digitalizar y automatizar el crédito informal (fiados) en tiendas de abarrotes, bodegas, minimarkets y comercios minoristas de Latinoamérica. Reemplaza el cuaderno de papel por un sistema centralizado, automatizado y transparente.
 
 ---
 
@@ -12,7 +12,7 @@ Fiamas es la plataforma SaaS integral diseñada para digitalizar y automatizar e
    - Frase principal exacta: *“Digitalizando la confianza de tu negocio.”*
    - Subtítulo persuasivo orientado al comercio popular y retail.
    - **Mockup Interactivo de iPhone 15 Pro:**
-     - Simulación funcional de la app móvil Fiamas (Flutter).
+     - Simulación funcional de la app móvil Flivo (Flutter).
      - Navegación interactiva entre pantallas: **Inicio / Dashboard**, **Lista de Clientes / Fiadores**, **Registrar Fiado (+)** con cálculo dinámico en tiempo real, **Cobranza WhatsApp** con simulación de envío de mensajes respetuosos, y **Ficha de Tienda**.
      - Dynamic Island animada, toasts de feedback y barra de gestos.
 
@@ -22,10 +22,10 @@ Fiamas es la plataforma SaaS integral diseñada para digitalizar y automatizar e
    - Diseño limpio con bordes redondeados, sombra sutil y modal emergente accesible.
 
 3. **Arquitectura del Ecosistema:**
-   - Explicación del monorepo (`fiamas-tiendas`) con panel web de administración (React + Vite) y backend central (Node.js, Express, PostgreSQL), complementado con la app móvil (`fiamas_app` en Flutter).
+   - Explicación del monorepo (`flivo-tiendas`) con panel web de administración (React + Vite) y backend central (Node.js, Express, PostgreSQL), complementado con la app móvil (`flivo_app` en Flutter).
 
 4. **Secciones Completas:**
-   - **Problema vs Solución:** Comparación visual directa entre el cuaderno de papel tradicional vs. Fiamas.
+   - **Problema vs Solución:** Comparación visual directa entre el cuaderno de papel tradicional vs. Flivo.
    - **Solución:** Módulos de atención en mostrador, web gerencial y seguridad en la nube.
    - **Beneficios:** 5 pilares de impacto financiero (hasta 98% de recuperación, límites de crédito, cobranza cordial).
    - **Características:** Registro en 5 segundos, recibos digitales, semáforo de riesgo, modo offline-first.

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, X, Download } from 'lucide-react';
-import fiamasLogo from '../../assets/fiamas.png';
+import flivoLogo from '../../assets/flivo.png';
 
 interface NavbarProps {
   onOpenDownload: () => void;
@@ -117,11 +117,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
             href="/"
             onClick={handleLogoClick}
             className="flex items-center group focus:outline-none py-0.5"
-            aria-label="Fiamas Inicio"
+            aria-label="Flivo Inicio"
           >
             <img
-              src={fiamasLogo}
-              alt="Fiamas"
+              src={flivoLogo}
+              alt="Flivo"
               className="h-9 sm:h-10 w-auto object-contain group-hover:opacity-90 transition duration-150"
             />
           </a>
